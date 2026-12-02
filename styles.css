@@ -1,0 +1,19 @@
+body {
+    background-color: yellowgreen;
+    font-size: large;
+    font-weight: 300;
+    align-content: center;
+    -moz-box-align: center;
+}
+
+h1 {
+    color: yellowgreen
+}
+
+table {
+    color: rgb(36, 32, 32);
+}
+
+th {
+    color: blue;
+}
